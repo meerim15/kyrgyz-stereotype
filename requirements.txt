@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+matplotlib
+torch
+transformers
+accelerate
+sentencepiece
+protobuf
+openpyxl

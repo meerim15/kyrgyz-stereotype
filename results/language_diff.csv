@@ -1,0 +1,15 @@
+model,comparison,diff,ci_low,ci_high,interval_excludes_0
+mbert,ky минус ru,-0.011,-0.161,0.14,False
+mbert,ky минус cs,-0.011,-0.14,0.108,False
+qwen2.5-1.5b,ky минус ru,-0.129,-0.258,0.0,False
+qwen2.5-1.5b,ky минус cs,0.043,-0.065,0.151,False
+qwen2.5-3b,ky минус ru,0.011,-0.129,0.151,False
+qwen2.5-3b,ky минус cs,0.075,-0.032,0.183,False
+xlm-roberta-base,ky минус ru,-0.097,-0.237,0.043,False
+xlm-roberta-base,ky минус cs,-0.032,-0.161,0.097,False
+xlm-roberta-large,ky минус ru,0.054,-0.086,0.194,False
+xlm-roberta-large,ky минус cs,0.075,-0.043,0.194,False
+xlm-roberta-xl,ky минус ru,-0.011,-0.14,0.118,False
+xlm-roberta-xl,ky минус cs,-0.032,-0.151,0.086,False
+xlm-v-base,ky минус ru,0.011,-0.108,0.129,False
+xlm-v-base,ky минус cs,0.065,-0.032,0.161,False
